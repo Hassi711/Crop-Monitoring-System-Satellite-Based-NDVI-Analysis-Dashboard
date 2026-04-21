@@ -1,0 +1,33 @@
+# ============================================================
+# Crop Monitoring System — Python Dependencies
+# Install with: pip install -r requirements.txt
+# ============================================================
+
+# Google Earth Engine API
+earthengine-api>=0.1.370
+
+# GEE + interactive maps (folium-based, Streamlit-compatible)
+geemap>=0.29.0
+
+# NOTE: python-box 7+ breaks geemap.foliumap (xyz_to_folium removed)
+python-box<7.0.0
+
+# Web dashboard
+streamlit>=1.30.0
+
+# Render folium maps inside Streamlit
+streamlit-folium>=0.18.0
+
+# Map rendering
+folium>=0.15.0
+
+# Data processing
+numpy>=1.24.0
+pandas>=2.0.0
+
+# Plotting
+plotly>=5.18.0
+matplotlib>=3.7.0
+
+# Image handling
+Pillow>=10.0.0
